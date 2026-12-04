@@ -40,11 +40,11 @@ Warm the path up once before asserting, if it lazily creates state on its first 
 A test that checks the probe itself is wired up is a good companion: a silently broken
 allocator hook would otherwise let the real test pass by accident.
 
-Add it as a dev-dependency. It is not on crates.io yet, so depend on it by path or git:
+Add it as a dev-dependency:
 
 ```toml
 [dev-dependencies]
-tpt-dsp-testkit = { git = "https://github.com/TPT-Solutions/tpt-dsp" }
+tpt-dsp-testkit = "0.3"
 ```
 
 The framework uses it in `tpt-dsp-wasm` (`pedalboard.rs`), and its own tests are in

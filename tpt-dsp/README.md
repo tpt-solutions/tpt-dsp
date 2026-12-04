@@ -8,12 +8,11 @@ crates when you want several of them.
 
 ```toml
 [dependencies]
-tpt-dsp = { git = "https://github.com/TPT-Solutions/tpt-dsp" }                 # default features
-# tpt-dsp = { git = "...", default-features = false, features = ["io"] }      # pick your own
+tpt-dsp = "0.3"                                             # default features
+# tpt-dsp = { version = "0.3", default-features = false, features = ["io"] }  # pick your own
 ```
 
-The crate is not on crates.io yet (see [`PUBLISHING.md`](https://github.com/TPT-Solutions/tpt-dsp/blob/master/PUBLISHING.md)),
-so depend on it by git or path.
+The crate is on crates.io at 0.3.0 (see [`PUBLISHING.md`](https://github.com/TPT-Solutions/tpt-dsp/blob/master/PUBLISHING.md)).
 
 ## Features
 

@@ -1,7 +1,10 @@
 # Contributing to tpt-dsp
 
-Thanks for your interest in improving `tpt-dsp`! This document covers the
-conventions and checks every change must satisfy before it is merged.
+Thanks for your interest in improving `tpt-dsp`! Contributions are accepted
+**through GitHub issues only**. Pull requests are not accepted. Open an issue
+to report a bug, request a feature, or propose a change, and the maintainers
+will take it from there. The conventions below describe the standards any
+proposed change must meet.
 
 ## Ground rules
 
@@ -21,15 +24,16 @@ conventions and checks every change must satisfy before it is merged.
 
 ## Workflow
 
-1. Fork and create a topic branch off `master`.
-2. Make your change with tests. New public items need doc comments
-   (`//!` / `///`) — `#![warn(missing_docs)]` is enforced.
-3. Run the local checks below. CI must be green.
-4. Open a pull request describing the *why* and the *what*.
+1. Search the existing issues to check whether your bug, feature or idea is
+   already tracked.
+2. Open a new issue describing the *why* and the *what*. For bugs, include
+   steps to reproduce, the expected behaviour and the actual behaviour.
+3. Discussion and any implementation happen in the issue. Pull requests are
+   not accepted.
 
 ## Local checks
 
-Run these before pushing:
+Maintainers run these before merging any change:
 
 ```sh
 cargo fmt   --all -- --check

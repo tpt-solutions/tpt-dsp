@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+No crate code has changed since 0.3.0; the entries below are repository, CI and documentation changes.
+
+### Changed
+- `.github/workflows/release.yml` can be started by hand from the Actions tab with an existing tag. The jobs check out that tag, so the gate and the CHANGELOG section come from the tagged commit. The release gate installs `libudev-dev`, as the CI job does.
+- CI: `taiki-e/install-action` is pinned to a newer commit. `actions/setup-python` is at v7.1.0 and `actions/upload-artifact` at v7.0.2.
+
+### Documentation
+- `PUBLISHING.md` records the 0.3.0 crates.io uploads and the release procedure.
+- The `tpt-dsp-testkit` and `tpt-dsp` READMEs give crates.io dependency lines instead of git or path ones.
+
 ## [0.3.0] - 2026-11-07
 
 ### Changed

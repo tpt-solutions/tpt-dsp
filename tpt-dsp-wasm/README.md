@@ -91,7 +91,7 @@ python -m http.server 8080 --directory www   # or: npx serve www
 ```
 
 `localhost` counts as a secure context, so `getUserMedia` works without TLS.
-Click **Start**, allow microphone access, and use headphones — an open speaker
+Click **Start (microphone)** (or **Start (demo tone)** to hear the chain without a mic), allow microphone access, and use headphones — an open speaker
 plus a live mic through a distortion pedal is a feedback loop.
 
 ## Filter designer
